@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 473｜White-Seam Folk Tiles: keeps the photograph and rebuilds its subject and objects on pure white as a modern folk-geometric illustration of bold flat shapes. Hard-edge flat vector fills with no outlines tessellate radiating fans, stripes, diamonds and dot grids separated by crisp white seams, alternating limited vivid hues from the photo on a clean high-key ground. Anchored low on a grid with an off-centre upward form in asymmetric balance, it leaves hairline margins on the sides and bottom, a wide white top crossed only by fine pastel wavy lines, and no lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-473 or asks for folk-geometric pattern tiles, white-seam flat inlay or bright vector folk art from a photo.",
+  "short_description": "白缝彩纹：把照片主体拆成白缝隔开的鲜亮几何纹样，在纯白底上紧邻嵌拼",
+  "zh-CN": {
+    "name": "白缝彩纹",
+    "tagline": "把照片主体拆成白缝隔开的鲜亮几何纹样，在纯白底上紧邻嵌拼。",
+    "look": "上半留着原照片真实的摄影风貌，里面的主体和物件都保持拍摄时的样子。下半换成纯白底上的现代民俗几何插画，把照片里的主体和物件提炼成扁平大形，用硬边矢量平涂、不画轮廓线，将放射扇、条纹、菱格与点阵紧邻嵌拼，靠白缝镂空隔开并逐格跳色，让主体完全由纯色纹样单元拼合显形。颜色随着照片里的色相走，整体锁定明亮鲜艳的高纯基调，白底占去大片画面，强对比的有限几种颜色均衡交错，洁净通透，带着明快、雀跃的气息。画面依托网格把重心稳稳沉在下方，主形与偏在一侧向上伸展的局部呼应成非对称平衡，图样与留白在下半大致相当，周圈都留出页边、不碰画边，左右和底边只留窄窄的细边，顶部则敞开宽阔空白，只划过极细的淡彩波浪横线来带出节奏，不添多余装饰，也不配任何文字。",
+    "traits": [
+      "纯白底民俗几何",
+      "放射扇与菱格点阵",
+      "白缝镂空逐格跳色",
+      "无轮廓硬边平涂",
+      "顶部极细淡彩波浪线",
+      "重心下沉无字留白"
+    ],
+    "good": [
+      "轮廓利落、色彩鲜明的静物和食物：花瓶里的花、水果碗、彩绘瓷杯、糖果盒",
+      "姿态清楚的人或动物：站立的小狗、穿亮色衣裙走路的人、枝头的小鸟、猫",
+      "带竖向线条或鲜明外形的小建筑和景物：海边灯塔、圆顶教堂、风车、路边小亭",
+      "花瓣或枝叶舒展的花卉植物：大朵波斯菊、向日葵、盆栽仙人掌、成束郁金香"
+    ],
+    "poor": [
+      "想保留写实光影、渐变、笔触肌理，或给图形加上黑线描边的需求",
+      "想要暗沉、低调、做旧或灰蒙蒙气氛的照片，画面会转成纯白底上的高纯鲜亮配色",
+      "想在图上写标题、副题或展签文字的需求，设计里不配任何文字",
+      "想要图画顶边出血、左右留很宽空边，或在顶部空白里堆满花纹装饰的需求"
+    ]
+  },
+  "en": {
+    "name": "White-Seam Folk Tiles",
+    "tagline": "Turns your photo's subject into vivid folk-geometric patterns separated by crisp white seams on pure white.",
+    "look": "The upper half keeps the photograph in its true photographic look, so the subject and objects stay as they were shot. The lower half becomes a modern folk-geometric illustration on pure white: the subject and nearby objects are simplified into bold flat shapes, built with hard-edge flat vector fills and no outlines, tessellating radiating fans, stripes, diamonds and dot grids tightly side by side with crisp white negative-space seams and alternating colours per tile so the form emerges solely from solid-colour pattern units. The hues follow the photograph while staying high-key, vivid and luminous, with pure white covering most of the field and a limited set of strong-contrast colours balanced in lively alternation, clean and bright with a buoyant, joyful feeling. Anchored low on a grid, the main form answers an off-centre upward section in asymmetric balance so artwork and white space share the lower half roughly equally; clear margins keep everything off the edges, leaving only a hairline sliver along the sides and bottom while opening a wide top space crossed solely by whisper-fine pastel wavy lines, with no extra ornament and no lettering.",
+    "traits": [
+      "Folk-geometric tiles on pure white",
+      "Radiating fans, stripes and diamonds",
+      "Crisp white seams, alternating hues",
+      "Hard-edge flat fills, no outlines",
+      "Fine pastel wavy lines at top",
+      "Low-anchored layout, no lettering"
+    ],
+    "good": [
+      "Still life and food with crisp shapes and bright colour: flowers in a vase, a fruit bowl, painted cups, a tin of sweets",
+      "People or animals with clear poses: a standing dog, people walking in colourful outfits, a perched bird, a cat",
+      "Small buildings and structures with upward silhouettes: a coastal lighthouse, a domed chapel, a windmill, a garden pavilion",
+      "Flowers and plants with open petals or stems: cosmos blossoms, sunflowers, potted cacti, a bunch of tulips"
+    ],
+    "poor": [
+      "Requests for realistic shading, gradients, brushwork texture, or drawn outlines around shapes",
+      "Photos that need a dark, muted, vintage or moody atmosphere, since the palette locks to bright high-key hues on pure white",
+      "Requests for a title, caption or label on the design, since no lettering is added",
+      "Requests for edge-to-edge full bleed, wide side borders, or busy decoration across the open white top"
+    ]
+  },
+  "ja": {
+    "name": "白抜きの彩り模様",
+    "tagline": "写真の主体を白抜きのすき間で分けた鮮やかな幾何学模様に組み替え、純白の地に敷き詰めます。",
+    "look": "上半分は撮られたままの写真で、そこに写る主体や物の自然な見え方がそのまま残ります。下半分は純白の地の上の現代的な民俗幾何イラストになり、写真の主体と物を平たい大きな形へまとめ、輪郭線のない縁のくっきりしたベタ塗りで、放射状の扇、縞、ひし形、ドット格子をすき間なく隣り合わせ、くっきりした白抜きの切れ目で区切りながら区画ごとに色を切り替えて、純色の模様ユニットだけで形を浮かび上がらせます。色相は写真に合わせて変わりつつも明るく彩度の高い澄んだ調子にそろえ、広い白地の中で対比の強い限られた色をバランスよく交互に配し、清々しく弾むような明るさを生みます。格子に沿って重心を下方に落ち着かせ、主となる形と片側へ縦に伸びる部分が非対称に釣り合い、下半分は図柄と余白がおおよそ釣り合う配分で、端に触れないよう周りに余白を取り、左右と下端は細い線ほどの空きにとどめ、上辺には広い白地を開けて、ごく細い淡彩の波線だけで軽やかにリズムを刻み、余計な飾りも文字も一切入れません。",
+    "traits": [
+      "純白の地の民俗幾何イラスト",
+      "放射状の扇・縞・ひし形・ドット",
+      "白抜き区切りと区画ごとの配色",
+      "輪郭線のない硬いベタ塗り",
+      "上部の極細淡彩の波線",
+      "下方重心と文字のない余白"
+    ],
+    "good": [
+      "形がはっきりして色も鮮やかな静物や食べ物：花瓶の花、フルーツボウル、絵付けの器、菓子缶",
+      "姿勢の分かりやすい人や動物：立ち上がった犬、明るい服で歩く人、枝の鳥、猫",
+      "縦に伸びる輪郭を持つ小さな建物や景物：海辺の灯台、丸屋根の礼拝堂、風車、あずまや",
+      "花びらや茎が広がる草花：コスモス、ひまわり、鉢植えのサボテン、チューリップの花束"
+    ],
+    "poor": [
+      "写実的な陰影、グラデーション、筆致の質感、あるいは輪郭線を加えたい場合",
+      "暗く渋い、くすんだ、落ち着いた雰囲気のままにしたい写真（純白の地と高彩度の明るい配色に変わります）",
+      "デザインに題名や説明文などの文字を入れたい場合（文字は一切入りません）",
+      "絵を画面の端まで広げたい、左右に広い余白を取りたい、上部の白地を飾りで埋めたい場合"
+    ]
+  },
+  "ko": {
+    "name": "흰 틈 색무늬",
+    "tagline": "사진 속 주체를 흰 틈으로 나눈 선명한 기하 무늬로 풀어 순백 바탕에 빈틈없이 엮습니다.",
+    "look": "위쪽은 찍힌 그대로의 사진이라, 그 안의 주체와 사물이 실제 사진 느낌 그대로 남습니다. 아래쪽은 순백 바탕 위의 현대 민속 기하 일러스트로 바뀌어, 사진 속 주체와 사물을 납작한 큰 형태로 간추리고, 윤곽선 없이 경계가 또렷한 단색 평칠로 부채꼴 방사 무늬, 줄무늬, 마름모 격자, 점 격자를 나란히 맞물려 끼워 넣으며, 선명한 흰 틈과 내부 여백으로 칸을 가르고 칸마다 색을 번갈아 바꾸어 순색 무늬 조각만으로 형태가 드러나게 합니다. 색상은 사진에 따라 달라지되 밝고 채도 높은 선명한 톤을 유지하고, 순백 바탕이 넓은 면적을 차지하는 가운데 대비가 뚜렷한 한정된 색들이 고르게 엇갈려 맑고 투명하며 경쾌하고 들뜬 느낌을 전합니다. 격자에 맞춰 무게를 아래쪽에 안정감 있게 내리고, 주된 형태와 한쪽으로 길게 솟은 부분이 비대칭 균형을 이루며, 아래쪽 화면에서 그림과 여백이 엇비슷한 비중을 나누고, 둘레에 여백을 두어 어느 쪽도 가장자리에 닿지 않되 좌우와 아래는 아주 가는 틈만 남기고 위쪽은 넓게 비워 아주 가는 파스텔 물결선만으로 리듬을 긋고, 불필요한 장식이나 글자는 전혀 넣지 않습니다.",
+    "traits": [
+      "순백 바탕 민속 기하 일러스트",
+      "방사 부채꼴·줄무늬·마름모·점 격자",
+      "흰 틈 분할과 칸별 교차 배색",
+      "윤곽선 없는 단색 평칠",
+      "상단 여백의 가는 파스텔 물결선",
+      "아래로 내린 무게와 무문자 구성"
+    ],
+    "good": [
+      "모양이 또렷하고 색이 밝은 정물과 음식: 꽃병의 꽃, 과일 그릇, 무늬 컵, 과자 상자",
+      "자세가 분명한 사람이나 동물: 일어선 강아지, 밝은 옷을 입고 걷는 사람, 가지 위의 새, 고양이",
+      "세로로 뻗는 윤곽이 있는 작은 건물과 풍경: 바닷가 등대, 돔 지붕 예배당, 풍차, 정자",
+      "꽃잎이나 줄기가 시원하게 펼쳐진 식물: 코스모스, 해바라기, 화분 선인장, 튤립 다발"
+    ],
+    "poor": [
+      "사실적인 명암, 그라데이션, 붓질 질감, 또는 형태를 두르는 윤곽선을 원하는 경우",
+      "어둡고 차분하거나 바랜 분위기가 필요한 사진(순백 바탕의 밝고 채도 높은 색으로 바뀝니다)",
+      "디자인에 제목이나 안내 문구 같은 글자를 넣고 싶은 경우(글자는 전혀 들어가지 않습니다)",
+      "그림이 가장자리까지 꽉 차거나, 좌우 여백이 넓거나, 위쪽 빈칸에 장식이 가득하기를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "نقوش الفواصل البيضاء",
+    "tagline": "يحوّل عنصر صورتك إلى نقوش هندسية شعبية زاهية تفصلها فواصل بيضاء دقيقة فوق أرضية بيضاء خالصة.",
+    "look": "يبقى النصف العلوي الصورة الفوتوغرافية الحقيقية كما التُقطت، بما فيها من عنصر وأشياء واضحة. يصير النصف السفلي رسماً توضيحياً هندسياً شعبياً معاصراً على أرضية بيضاء خالصة: يُختزل العنصر والأشياء في الصورة إلى أشكال مسطّحة عريضة، بتعبئة لونية مسطّحة حادة الحواف ومن دون خطوط محيط، تتجاور فيها المراوح الشعاعية والأشرطة والمعيّنات وشبكات النقاط بتعشيق محكم، وتفصل بينها فواصل وتفريغات بيضاء واضحة مع تبديل اللون من قطعة إلى أخرى، فيظهر الشكل وحده من تآلف هذه الوحدات اللونية الخالصة. تتغيّر الدرجات اللونية تبعاً للصورة مع الحفاظ على إضاءة عالية وتشبع زاهٍ، بينما تشغل الأرضية البيضاء المساحة الأوسع وتتوزّع فوقها مجموعة محدودة من الألوان المتباينة بتناوب متوازن، صافية ومشرقة تبعث إحساساً مرحاً خفيفاً. يقوم التكوين على شبكة يرسو ثقلها في الأسفل حيث يتقابل الشكل الرئيس مع جزء عمودي مائل إلى أحد الجانبين في توازن غير متناظر، ويتقاسم الرسم والفراغ النصف السفلي بالتساوي تقريباً، مع هوامش واضحة تمنع ملامسة الحواف؛ إذ يبقى شريط بالغ الرقة عند الجانبين والأسفل بينما ينفتح فراغ واسع في الأعلى تعبره خطوط متموجة أفقية بالغة النعومة بألوان باستيل هادئة لإيقاع خفيف فحسب، بلا أي زخارف إضافية وبلا أي كتابة.",
+    "traits": [
+      "نقوش هندسية شعبية على بياض خالص",
+      "مراوح شعاعية وأشرطة ومعيّنات ونقاط",
+      "فواصل بيضاء وتناوب لوني حيوي",
+      "تعبئة مسطّحة حادة بلا خطوط محيط",
+      "خطوط متموجة باستيل رقيقة في الأعلى",
+      "ثقل سفلي وفراغ بلا كتابة"
+    ],
+    "good": [
+      "طبيعة صامتة وطعام بأشكال واضحة وألوان زاهية: أزهار في مزهرية، وعاء فاكهة، أكواب مزخرفة، علبة حلوى",
+      "أشخاص أو حيوانات بوقفة واضحة: كلب واقف، أشخاص يمشون بملابس ملوّنة، طائر على غصن، قطة",
+      "مبانٍ صغيرة وهياكل بامتداد عمودي: منارة ساحلية، كنيسة صغيرة بقباب، طاحونة هواء، مظلة حديقة",
+      "أزهار ونباتات ببتلات وسيقان مفتوحة: أزهار الكوزموس، دوار الشمس، صبار في أصيص، باقة توليب"
+    ],
+    "poor": [
+      "طلب تظليل واقعي أو تدرّجات أو ملمس فرشاة أو رسم خطوط محيط حول الأشكال",
+      "صور تحتاج إلى جو داكن أو باهت أو قديم، إذ يثبت الأسلوب على ألوان مشرقة عالية التشبع فوق بياض خالص",
+      "طلب إضافة عنوان أو تعليق أو بطاقة نصية، فالتصميم يخلو تماماً من أي كتابة",
+      "طلب ملء الإطار حتى الحواف أو ترك هوامش جانبية عريضة أو تزيين الفراغ العلوي بزخارف كثيرة"
+    ]
+  }
+}
