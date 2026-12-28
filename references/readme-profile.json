@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 473｜White-Seam Folk Tiles: keeps the photograph and rebuilds its subject and objects on pure white as a modern folk-geometric illustration of bold flat shapes. Hard-edge flat vector fills with no outlines tessellate radiating fans, stripes, diamonds and dot grids separated by crisp white seams, alternating limited vivid hues from the photo on a clean high-key ground. Anchored low on a grid with an off-centre upward form in asymmetric balance, it leaves hairline margins on the sides and bottom, a wide white top crossed only by fine pastel wavy lines, and no lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-473 or asks for folk-geometric pattern tiles, white-seam flat inlay or bright vector folk art from a photo.",
-  "short_description": "白缝彩纹：把照片主体拆成白缝隔开的鲜亮几何纹样，在纯白底上紧邻嵌拼",
+  "short_description": "彩扇菱格块·白缝镂空分隔·拼布被面：把照片主体拆成白缝隔开的鲜亮几何纹样，在纯白底上紧邻嵌拼",
   "zh-CN": {
-    "name": "白缝彩纹",
+    "name": "彩扇菱格块·白缝镂空分隔·拼布被面",
+    "old_name": "白缝彩纹",
+    "open": "彩扇和圆点沉在白底中下部，大多靠白缝隔开。天头只有淡彩细波浪线，不配字。",
+    "points": [
+      {
+        "title": "红裙摆变成彩纸扇",
+        "text": "海边背影那张，红裙拆成红橙粉的扇片。白缝一隔，左右两片撑成了纸扇。软布换成硬边扇面后，裙摆甩开的动势很利落。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "火烈鸟领着人往左看",
+        "text": "火烈鸟那张，两只鸟偏右站着，和左下角的大放射扇是同一套红粉色。你的视线会先落在鸟身上，再顺着朝左转的鸟头，滑到左下角。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "不用描边，把物体拆成彩扇、菱格和圆点，每块留白缝再换色。白缝兜着形状，配色再跳也不乱。挪去画下午茶，杯身拼菱格，奶油拆成扇片。",
+    "trick_prompt": "纯白底硬边矢量平涂，无轮廓线；主体拆成放射扇、菱格和点阵，白缝分隔、逐格跳色，图案沉底，天头加细波浪线，无文字。",
+    "when": "轮廓清楚或有重复元素的照片都合适，比如窗台上的猫、一池锦鲤。原片偏暗也能拉亮。",
     "tagline": "把照片主体拆成白缝隔开的鲜亮几何纹样，在纯白底上紧邻嵌拼。",
     "look": "上半留着原照片真实的摄影风貌，里面的主体和物件都保持拍摄时的样子。下半换成纯白底上的现代民俗几何插画，把照片里的主体和物件提炼成扁平大形，用硬边矢量平涂、不画轮廓线，将放射扇、条纹、菱格与点阵紧邻嵌拼，靠白缝镂空隔开并逐格跳色，让主体完全由纯色纹样单元拼合显形。颜色随着照片里的色相走，整体锁定明亮鲜艳的高纯基调，白底占去大片画面，强对比的有限几种颜色均衡交错，洁净通透，带着明快、雀跃的气息。画面依托网格把重心稳稳沉在下方，主形与偏在一侧向上伸展的局部呼应成非对称平衡，图样与留白在下半大致相当，周圈都留出页边、不碰画边，左右和底边只留窄窄的细边，顶部则敞开宽阔空白，只划过极细的淡彩波浪横线来带出节奏，不添多余装饰，也不配任何文字。",
     "traits": [
